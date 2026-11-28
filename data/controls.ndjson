@@ -1,0 +1,9 @@
+{"id":"a1","at":0,"source":"west","kind":"applied","generation":1,"value":{"ordinary":6,"reserve":5}}
+{"id":"a2","at":0,"source":"east","kind":"applied","generation":1,"value":{"ordinary":3,"reserve":6}}
+{"id":"a3","at":7,"source":"west","kind":"control-paused","generation":1,"value":{}}
+{"id":"a4","at":10,"source":"east","kind":"applied","generation":2,"value":{"ordinary":3,"reserve":6}}
+{"id":"a5","at":13,"source":"backhaul","kind":"capacity","generation":2,"value":{"window":1,"limit":12}}
+{"id":"a6","at":17,"source":"west","kind":"applied","generation":1,"value":{"ordinary":6,"reserve":5}}
+{"id":"a7","at":21,"source":"west","kind":"control-resumed","generation":1,"value":{}}
+{"id":"a8","at":23,"source":"west","kind":"usage","generation":1,"value":{"window":0,"units":5}}
+{"id":"a9","at":26,"source":"east","kind":"released","generation":2,"value":{"window":2,"units":2}}

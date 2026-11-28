@@ -1,0 +1,49 @@
+{
+  "links": {
+    "fields": [
+      "id",
+      "entrypoints",
+      "windows",
+      "windowSec"
+    ],
+    "references": []
+  },
+  "grants": {
+    "fields": [
+      "id",
+      "station",
+      "class",
+      "entrypoints",
+      "notBefore",
+      "expires",
+      "reservedUnits",
+      "tier"
+    ],
+    "references": []
+  },
+  "messages": {
+    "fields": [
+      "id",
+      "at",
+      "entrypoint",
+      "station",
+      "class",
+      "verified",
+      "digest",
+      "units",
+      "deadline"
+    ],
+    "references": []
+  },
+  "controls": {
+    "fields": [
+      "id",
+      "at",
+      "source",
+      "kind",
+      "generation",
+      "value"
+    ],
+    "references": []
+  }
+}

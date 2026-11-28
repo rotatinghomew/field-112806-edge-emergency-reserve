@@ -1,0 +1,9 @@
+{"id":"m1","at":2,"entrypoint":"west","station":"flood-a","class":"water","verified":true,"digest":"a1","units":4,"deadline":16}
+{"id":"m1","at":3,"entrypoint":"east","station":"flood-a","class":"water","verified":true,"digest":"a1","units":4,"deadline":16}
+{"id":"m1","at":4,"entrypoint":"east","station":"flood-a","class":"water","verified":false,"digest":"h9","units":4,"deadline":16}
+{"id":"bulk2","at":5,"entrypoint":"east","station":"pack-b","class":"photo","verified":true,"digest":"b2","units":8,"deadline":25}
+{"id":"cold1","at":11,"entrypoint":"east","station":"pack-b","class":"cold","verified":true,"digest":"c3","units":5,"deadline":26}
+{"id":"m2","at":12,"entrypoint":"west","station":"flood-a","class":"water","verified":true,"digest":"c4","units":5,"deadline":24}
+{"id":"cold2","at":14,"entrypoint":"east","station":"pack-b","class":"cold","verified":true,"digest":"d5","units":5,"deadline":29}
+{"id":"m2","at":16,"entrypoint":"east","station":"flood-a","class":"water","verified":true,"digest":"c4","units":5,"deadline":24}
+{"id":"loose","at":22,"entrypoint":"west","station":"dorm-c","class":"cold","verified":true,"digest":"e6","units":3,"deadline":31}

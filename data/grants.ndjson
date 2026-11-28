@@ -1,0 +1,3 @@
+{"id":"g1","station":"flood-a","class":"water","entrypoints":["east","west"],"notBefore":0,"expires":28,"reservedUnits":5,"tier":1}
+{"id":"g2","station":"pack-b","class":"cold","entrypoints":["east"],"notBefore":0,"expires":39,"reservedUnits":6,"tier":2}
+{"id":"g3","station":"dorm-c","class":"cold","entrypoints":["west"],"notBefore":0,"expires":11,"reservedUnits":2,"tier":3}
