@@ -8,6 +8,8 @@
   },
   "scripts": {
     "data": "node src/data.mjs",
+    "replay": "node src/cli.mjs replay",
+    "drill": "node src/cli.mjs drill",
     "test": "node --test"
   }
 }
